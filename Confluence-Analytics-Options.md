@@ -1,0 +1,1 @@
+While Confluence provides some built-in analytics, these will not in most cases give you insights you can put to use. They are very high-level summaries that are perhaps useful for IT to confirm that the system is running and being used. You'll need to go with either a third-party plugin or your own customization to get information that's relevant to decision making.

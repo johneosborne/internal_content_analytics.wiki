@@ -12,3 +12,4 @@ While Confluence provides some built-in analytics, these will not typically give
 ###Confluence REST APIs
 
 ###Confluence Database Queries
+* The Confluence database runs on MySQL. To run queries, you can download MySQL Workbench for free from http://www.mysql.com/products/workbench/. You can also query directly from Excel by using [Power Query](https://www.microsoft.com/en-us/download/details.aspx?id=39379&CorrelationId=e492bffc-bd8a-4ece-91de-3fd77fbb46b8). 

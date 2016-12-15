@@ -2,8 +2,12 @@ While Confluence provides some built-in analytics, these will not typically give
 
 ##Third-Party Confluence Plugins
 ###Google Analytics Plugin
+* For a business that has relatively low needs for data security, this is a great option. Just keep in mind that your internal operational data will be processed by a third party.
+* Use classic digital marketing methods to tailor your content to internal "customers".
 
 ###Archiving Plugin
+* This is a very powerful though simple tool. It generates lists of pages that have not been visited or updated, which helps with archiving (the original intent) and also for understanding the activity on your site.
+* Break down visits and freshness by space, and architect spaces to correspond to teams, and you get a way to prioritize effort by team for training in best writing practices.
 
 ##Other Third-Party Options
 ###Piwik
